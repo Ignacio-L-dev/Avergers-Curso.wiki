@@ -1,3 +1,3 @@
 [Home](Home)
 
-1. [Instalciones](Instalaciones_requeridas)
+1. [Instalciones](Instalaciones requeridas)
